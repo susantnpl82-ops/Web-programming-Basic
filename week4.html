@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Week 4 - Registration Form - Nepal Susant</title>
+</head>
+<body>
+
+    <h1>Registration Form</h1>
+
+    <form action="https://example.edu/register" method="post">
+
+        <fieldset>
+            <legend>Student</legend>
+
+            <label for="fn">First name</label>
+            <input id="fn" name="first" type="text"
+                   value="Nepal Susant" required>
+
+            <br><br>
+
+            <label for="em">Email</label>
+            <input id="em" name="email" type="email"
+                   value="susantnpl82@gmail.com" required>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Campus</legend>
+
+            <input type="radio" id="north"
+                   name="campus" value="north">
+            <label for="north">North Dock</label>
+
+            <input type="radio" id="south"
+                   name="campus" value="south">
+            <label for="south">South Pier</label>
+        </fieldset>
+
+        <br>
+
+        <p>
+            <label for="year">Year</label>
+            <select id="year" name="year">
+                <option value="">Choose one</option>
+                <option value="1">First year</option>
+                <option value="2">Second year</option>
+                <option value="3">Third year</option>
+            </select>
+        </p>
+
+        <fieldset>
+            <legend>Courses</legend>
+
+            <input type="checkbox" id="html"
+                   name="course" value="html">
+            <label for="html">HTML</label>
+
+            <input type="checkbox" id="web"
+                   name="course" value="web">
+            <label for="web">Web Production</label>
+        </fieldset>
+
+        <br>
+
+        <p>
+            <label for="comments">Comments</label>
+            <br>
+            <textarea id="comments" name="comments"
+                      rows="4" cols="40"></textarea>
+        </p>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <h2>Studio Hours</h2>
+
+    <table>
+        <caption>Studio Opening Hours (Sample Schedule)</caption>
+
+        <thead>
+            <tr>
+                <th scope="col">Day</th>
+                <th scope="col">Opening Hours</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <th scope="row">Monday</th>
+                <td>9:00 AM - 5:00 PM</td>
+            </tr>
+            <tr>
+                <th scope="row">Tuesday</th>
+                <td>9:00 AM - 5:00 PM</td>
+            </tr>
+            <tr>
+                <th scope="row">Wednesday</th>
+                <td>9:00 AM - 5:00 PM</td>
+            </tr>
+            <tr>
+                <th scope="row">Thursday</th>
+                <td>9:00 AM - 5:00 PM</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
